@@ -1,35 +1,44 @@
 <p align="center">
-  <img src="docs/appfusion/materials/tapp/wordmark.png" alt="Tapp" width="900">
+  <img src="docs/new-design/wordmark.png" alt="Tapp" width="500">
 </p>
 
-<p align="center"><strong>A voice assistant for your iPhone.</strong><br>Speak a request. Let Tapp find its way through the app.</p>
+<p align="center"><strong>Say it. Tapp moves.</strong><br>A voice assistant that moves through your iPhone apps for you.</p>
 
 <p align="center">
-  <a href="docs/appfusion/materials/tapp/demo-footage/Tapp-In-Action-Refined-Split.mp4">Watch the demo</a> ·
-  <a href="docs/appfusion/materials/tapp/Tapp-AppFusion.pptx">View the pitch</a> ·
-  <a href="docs/DEVELOPMENT.md">Build Tapp</a> ·
-  <a href="docs/README.md">Explore the docs</a>
+  <a href="docs/new-design/README.md">See the new design</a> ·
+  <a href="docs/new-design/slides/Tapp-New-Design.pptx">View the slides</a> ·
+  <a href="docs/new-design/videos/Walkthrough.mp4">Watch the walkthrough</a> ·
+  <a href="docs/DEVELOPMENT.md">Build Tapp</a>
 </p>
 
-## Inside Tapp
+<p align="center"><img src="docs/new-design/walkthrough.gif" alt="Tapp walkthrough: Ask, Plan, Hand-off, Move, Receipt" width="900"></p>
 
-Tapp explores how voice and AI can help people complete tasks across iPhone apps. In the recorded Spotify flow, it takes a spoken request, opens Spotify, enters “Daft Punk,” and checks the search results.
+## The new design
+
+Black and white, built from pixel blocks. You say it once, Tapp reads back the plan, then shrinks into the Dynamic Island and works inside your other apps. The Island never changes size: only its pixel icon changes, to show Tapp talking, listening, moving, clicking, typing or swiping. It asks before anything is paid or sent, and finishes with a receipt.
 
 <table>
-  <tr><th width="33%">Welcome</th><th width="33%">Home</th><th width="33%">Make a request</th></tr>
+  <tr><th width="20%">Ask</th><th width="20%">Plan</th><th width="20%">Hand-off</th><th width="20%">Move</th><th width="20%">Receipt</th></tr>
   <tr>
-    <td><a href="docs/appfusion/materials/tapp/screenshots/appfusion-welcome.png"><img src="docs/appfusion/materials/tapp/screenshots/appfusion-welcome.png" alt="Tapp welcome screen with Get started and Explore first"></a></td>
-    <td><a href="docs/appfusion/materials/tapp/screenshots/appfusion-home.png"><img src="docs/appfusion/materials/tapp/screenshots/appfusion-home.png" alt="Tapp home screen with a message field and microphone"></a></td>
-    <td><a href="docs/appfusion/materials/tapp/screenshots/appfusion-request.png"><img src="docs/appfusion/materials/tapp/screenshots/appfusion-request.png" alt="An unsent Spotify search request in Tapp’s dark composer"></a></td>
+    <td><img src="docs/new-design/screens/Ask.png" alt="Ask: hold to talk"></td>
+    <td><img src="docs/new-design/screens/Plan.png" alt="Plan: Tapp reads back the steps"></td>
+    <td><img src="docs/new-design/screens/Handoff.png" alt="Hand-off: Tapp shrinks into the Island"></td>
+    <td><img src="docs/new-design/running.gif" alt="Now running: only the Island icon changes"></td>
+    <td><img src="docs/new-design/screens/Receipt.png" alt="Receipt: what was done"></td>
   </tr>
 </table>
 
-*Screenshots: November 23 AppFusion simulator preview. The demo shows an October 30 physical iPhone run, with waiting time edited out. These represent the dated preview and recording, not a fresh verification of main.*
+*Rendered from the December 2026 design canvas, not recorded on a phone. Slides, videos and every screen are in [docs/new-design](docs/new-design/README.md).*
+
+## Earlier: AppFusion (November 2026)
+
+The first version, shown at AppFusion, took a spoken request, opened Spotify, entered “Daft Punk,” and checked the search results: [demo video](docs/appfusion/materials/tapp/demo-footage/Tapp-In-Action-Refined-Split.mp4) · [pitch deck](docs/appfusion/materials/tapp/Tapp-AppFusion.pptx).
 
 ## Start exploring
 
 | If you want to… | Start here |
 | --- | --- |
+| See the new design | [Slides, videos, and screens](docs/new-design/README.md) |
 | Understand the project | [AppFusion overview, pitch, and evidence](docs/appfusion/README.md) |
 | Run or contribute to the app | [Mac and Windows development guide](docs/DEVELOPMENT.md) |
 | Explore the visual direction | [Design library](design/README.md) |
@@ -46,6 +55,7 @@ Tapp explores how voice and AI can help people complete tasks across iPhone apps
 | [Sources/](Sources/) · [Tests/](Tests/) · [Shared/](Shared/) | Core library, tests, and shared code |
 | [Scripts/](Scripts/) · [DeveloperTools/](DeveloperTools/) · [CI/](CI/) | Development tools, build scripts, and CI |
 | [design/](design/) | Visual references and standalone design studies |
+| [docs/new-design/](docs/new-design/) | New design: slides, videos, and screens |
 | [docs/](docs/) | Development guidance, research, and AppFusion materials |
 
 ## Build and preview status
