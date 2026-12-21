@@ -1,34 +1,34 @@
 <p align="center">
-  <img src="docs/new-design/wordmark.png" alt="Tapp" width="500">
+  <img src="docs/new-design/wordmark.png" alt="Tapp.ai" width="420">
 </p>
 
-<p align="center"><strong>Say it. Tapp moves.</strong><br>A voice assistant that moves through your iPhone apps for you.</p>
+<p align="center"><strong>Tell it what you need.</strong><br>Tapp moves through your iPhone apps while you watch.</p>
 
 <p align="center">
-  <a href="docs/new-design/README.md">See the new design</a> ·
-  <a href="docs/new-design/slides/Tapp-New-Design.pptx">View the slides</a> ·
+  <a href="docs/new-design/README.md">See the app now</a> ·
+  <a href="docs/new-design/slides/Tapp-Now.pptx">View the slides</a> ·
   <a href="docs/new-design/videos/Walkthrough.mp4">Watch the walkthrough</a> ·
   <a href="docs/DEVELOPMENT.md">Build Tapp</a>
 </p>
 
-<p align="center"><img src="docs/new-design/walkthrough.gif" alt="Tapp walkthrough: Ask, Plan, Hand-off, Move, Receipt" width="900"></p>
+<p align="center"><img src="docs/new-design/walkthrough.gif" alt="Tapp walkthrough: hello, plan, move, talk" width="900"></p>
 
-## The new design
+## Where Tapp is now
 
-Black and white, built from pixel blocks. You say it once, Tapp reads back the plan, then shrinks into the Dynamic Island and works inside your other apps. The Island never changes size: only its pixel icon changes, to show Tapp talking, listening, moving, clicking, typing or swiping. It asks before anything is paid or sent, and finishes with a receipt.
+Tapp plans a task, then moves through your other apps for you, checking each step on screen before the next one. It asks before anything is paid, sent or deleted, and you can stop it at any time by tapping the Island or saying “stop”.
 
 <table>
-  <tr><th width="20%">Ask</th><th width="20%">Plan</th><th width="20%">Hand-off</th><th width="20%">Move</th><th width="20%">Receipt</th></tr>
+  <tr><th width="20%">Hello</th><th width="20%">Plan</th><th width="20%">Move</th><th width="20%">Talk</th><th width="20%">History</th></tr>
   <tr>
-    <td><img src="docs/new-design/screens/Ask.png" alt="Ask: hold to talk"></td>
-    <td><img src="docs/new-design/screens/Plan.png" alt="Plan: Tapp reads back the steps"></td>
-    <td><img src="docs/new-design/screens/Handoff.png" alt="Hand-off: Tapp shrinks into the Island"></td>
-    <td><img src="docs/new-design/running.gif" alt="Now running: only the Island icon changes"></td>
-    <td><img src="docs/new-design/screens/Receipt.png" alt="Receipt: what was done"></td>
+    <td><img src="docs/new-design/screens/hello.png" alt="Hi. I'm Tapp."></td>
+    <td><img src="docs/new-design/screens/plan.png" alt="Planning a Spotify task"></td>
+    <td><img src="docs/new-design/running.gif" alt="Now running: each step checked on screen"></td>
+    <td><img src="docs/new-design/screens/listening.png" alt="Listening"></td>
+    <td><img src="docs/new-design/screens/history.png" alt="Past tasks"></td>
   </tr>
 </table>
 
-*Rendered from the December 2026 design canvas, not recorded on a phone. Slides, videos and every screen are in [docs/new-design](docs/new-design/README.md).*
+*Recorded from the current app in the iOS Simulator with its built-in demo data. Slides, videos and more screens are in [docs/new-design](docs/new-design/README.md).*
 
 ## Earlier: AppFusion (November 2026)
 
@@ -38,7 +38,7 @@ The first version, shown at AppFusion, took a spoken request, opened Spotify, en
 
 | If you want to… | Start here |
 | --- | --- |
-| See the new design | [Slides, videos, and screens](docs/new-design/README.md) |
+| See the app now | [Slides, videos, and screens](docs/new-design/README.md) |
 | Understand the project | [AppFusion overview, pitch, and evidence](docs/appfusion/README.md) |
 | Run or contribute to the app | [Mac and Windows development guide](docs/DEVELOPMENT.md) |
 | Explore the visual direction | [Design library](design/README.md) |
@@ -55,7 +55,7 @@ The first version, shown at AppFusion, took a spoken request, opened Spotify, en
 | [Sources/](Sources/) · [Tests/](Tests/) · [Shared/](Shared/) | Core library, tests, and shared code |
 | [Scripts/](Scripts/) · [DeveloperTools/](DeveloperTools/) · [CI/](CI/) | Development tools, build scripts, and CI |
 | [design/](design/) | Visual references and standalone design studies |
-| [docs/new-design/](docs/new-design/) | New design: slides, videos, and screens |
+| [docs/new-design/](docs/new-design/) | The app now: slides, videos, and screens |
 | [docs/](docs/) | Development guidance, research, and AppFusion materials |
 
 ## Build and preview status
